@@ -1,8 +1,8 @@
 <h1 align="center">Hi, I'm Denmark Amano Daya 👋</h1>
 
 <p align="center">
-  <b>4x AWS Certified &nbsp;·&nbsp; 15 Years Software Engineer &nbsp;·&nbsp; Agentic Engineering</b><br/>
-  Cloud-native platforms, identity and fintech systems since 2011.
+  <b>4x AWS Certified &nbsp;·&nbsp; Agentic Engineering &nbsp;·&nbsp; Generative AI</b><br/>
+  Cloud-native platforms, identity and fintech systems, now going all-in on AI.
 </p>
 
 <p align="center">
@@ -16,6 +16,14 @@
 </p>
 
 ---
+
+### 👋 About me
+
+I'm a software engineer who builds cloud-native platforms on AWS, from serverless backends to the products people use every day. My goal is to move fully into AI: I build with AI agents daily, and I'm shipping AI-powered products like Supervizr, DexFS and LexPH.
+
+- 📚 **Currently:** reviewing for a **Generative AI Professional certification**
+- 🤖 **Focus:** generative AI, agentic engineering and LLM-powered products
+- ☁️ **Foundation:** AWS serverless, Terraform, TypeScript, Python and Rust
 
 ### 🏆 Highlights
 
@@ -72,18 +80,6 @@
     </td>
   </tr>
 </table>
-
-### 💼 Experience
-
-| Period | Role |
-|---|---|
-| 2026 | **Integration Engineer** · Mineral Resources Limited |
-| 2024–2025 | **Senior Software Engineer** · Xplor Technologies |
-| 2024 | **Senior Software Engineer** · Security Bank Finance |
-| 2022–2023 | **Senior Software Engineer** · UnionDigital Bank |
-| 2019–2022 | **International client engagements** (AU and overseas) |
-| 2014–2019 | **Automation Specialist** · Security Bank Corporation |
-| 2011–2014 | **Early career** · FilSupport 360 · MindTap Studios · LarvenTech Inc. |
 
 ### 📊 GitHub stats
 
