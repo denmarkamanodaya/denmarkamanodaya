@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=aws,ts,js,nodejs,react,python,rust,php,terraform,linux&theme=dark" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=aws,python,ts,js,nodejs,react,rust,php,terraform,linux&theme=dark" alt="Tech stack" />
 </p>
 
 ---
