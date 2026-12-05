@@ -85,8 +85,6 @@
 | 2014–2019 | **Automation Specialist** · Security Bank Corporation |
 | 2011–2014 | **Early career** · FilSupport 360 · MindTap Studios · LarvenTech Inc. |
 
-Also: **Founder** of DDA Tech · **Web & Technology Manager** at [Firetron Safety Systems](https://firetron.ph/)
-
 ### 📊 GitHub stats
 
 <p align="center">
