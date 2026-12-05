@@ -23,7 +23,7 @@ I'm a software engineer who builds cloud-native platforms on AWS, from serverles
 
 - 📚 **Currently:** reviewing for a **Generative AI Professional certification**
 - 🤖 **Focus:** generative AI, agentic engineering and LLM-powered products
-- ☁️ **Foundation:** AWS serverless, Terraform, TypeScript, Python and Rust
+- 🛠️ **Expertise:** deep, hands-on experience with AWS serverless, Terraform, TypeScript, Python and Rust
 
 ### 🏆 Highlights
 
@@ -31,15 +31,6 @@ I'm a software engineer who builds cloud-native platforms on AWS, from serverles
 - Modernised it from a legacy monolith into a **cloud-native, serverless platform** that has generated billions in revenue
 - Engineered a **real-time deduplication engine** that flagged **70K+ duplicate records**, scoring each and routing it to the right workflow
 - Led an **Auth0 CIAM rollout**: one sign-in for hundreds of thousands of customers, with zero migration downtime
-
-### ☁️ AWS Certifications
-
-<p align="center">
-  <a href="https://www.credly.com/badges/cbc7b675-5f83-4654-b142-95196dfb22b0"><img src="https://denmarkamanodaya.dev/badges/aws-solutions-architect-associate.png" width="110" alt="AWS Certified Solutions Architect – Associate" /></a>
-  <a href="https://www.credly.com/badges/1be243cd-f8d1-412a-ac51-ca1036935725"><img src="https://denmarkamanodaya.dev/badges/aws-developer-associate.png" width="110" alt="AWS Certified Developer – Associate" /></a>
-  <a href="https://www.credly.com/badges/805e6508-15dc-4d32-a448-7183da6d8d54"><img src="https://denmarkamanodaya.dev/badges/aws-ai-practitioner.png" width="110" alt="AWS Certified AI Practitioner" /></a>
-  <a href="https://www.credly.com/badges/406a09e7-c363-4fe1-a349-e8235a2d9fc4"><img src="https://denmarkamanodaya.dev/badges/aws-cloud-practitioner.png" width="110" alt="AWS Certified Cloud Practitioner" /></a>
-</p>
 
 ### 🚀 What I'm building
 
