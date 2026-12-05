@@ -52,19 +52,23 @@
 
 <table>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
       <h4><a href="https://github.com/denmarkamanodaya/faceless-video-generation">🎬 faceless-video-generation</a></h4>
-      Make faceless YouTube videos on your own PC: Shorts, long countdown documentaries and stickman stories. Script, storyboard, real stock footage + AI shots (ComfyUI, Wan 2.2, Qwen-Image), Kokoro voice and captions. No paid APIs.
+      Make faceless YouTube videos on your own PC: Shorts, documentaries and stickman stories, with stock + AI shots, voice and captions. No paid APIs.
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/denmarkamanodaya/dk-team">🤖 dk-team</a></h4>
       A Claude Code agent team (manager, implementers, tester, reviewer, auditor) that loops until your acceptance criteria pass, with a local pixel-art battle dashboard.
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/denmarkamanodaya/lexph">⚖️ LexPH</a></h4>
       A legal research assistant: search PDFs and get answers with exact citations, powered by Claude. Built in Rust.
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/denmarkamanodaya?tab=repositories">🚧 Coming soon</a></h4>
+      The next open-source project is on its way. Browse all my public repositories in the meantime.
     </td>
   </tr>
 </table>
